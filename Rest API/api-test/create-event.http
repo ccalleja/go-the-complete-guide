@@ -1,0 +1,10 @@
+POST localhost:8080/events
+content-type: application/json
+authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImNjM0BtYWkuY29tIiwiZXhwIjoxNzQzMzUyOTM3LCJ1c2VySWQiOjJ9.tvTHjAkK4gNUDPeElS7z2t59lL-ZWAJ3D1buXW1XtvQ
+
+{
+  "name": "Test Event 2",
+  "description": "Testing event creation post",
+  "location": "Test location",
+  "datetime": "2025-01-01T15:30:00.000Z"
+}

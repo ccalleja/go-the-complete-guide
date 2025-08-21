@@ -1,0 +1,2 @@
+DELETE localhost:8080/events/2
+content-type: application/json

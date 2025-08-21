@@ -1,0 +1,9 @@
+PUT localhost:8080/events/2
+content-type: application/json
+
+{
+  "name": "Test Event 2 - Updated",
+  "description": "Testing event creation post - and updating it",
+  "location": "Qala",
+  "datetime": "2025-01-01T15:30:00.000Z"
+}
